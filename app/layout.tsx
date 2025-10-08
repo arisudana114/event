@@ -18,6 +18,9 @@ export const metadata: Metadata = {
   title: "Salt and Light Decoration",
   description:
     "An event organizer in Jakarta available to plan and manage your events.",
+  icons: {
+    icon: "/saltandlight.png", // or "/favicon.png"
+  },
 };
 
 export default function RootLayout({
