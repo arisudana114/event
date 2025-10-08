@@ -1,5 +1,4 @@
 import ClientsSection from "@/components/ClientsSection";
-import Navbar from "@/components/Navbar";
 import Image from "next/image";
 
 export default function HomePage() {
